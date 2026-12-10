@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diskrep-cli"
+version = "0.1.0"
+description = "Summarize disk usage by top-level directory."
+requires-python = ">=3.10"
+authors = [{ name = "Romain Bonnet" }]
+license = { text = "MIT" }
+
+[project.scripts]
+diskrep = "diskrep:main"
+
+[tool.setuptools]
+py-modules = ["diskrep"]
+package-dir = { "" = "src" }
